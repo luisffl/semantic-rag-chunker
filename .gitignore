@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Environment variables
+.env
+.env.local
+
+# API Keys (safety first!)
+*.key
+secrets.json
+credentials.json
+
+# Pipeline outputs
+salidas_frases/
+salidas_embeddings/
+salidas_chunks/
+chunks_sparsed/
+rich_chunks/
+final_chunks/
+benchwork/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Compiled C
+chunk_builder
+chunk_builder.exe
+phrase_splitter
+phrase_splitter.exe
+*.o
+*.a
+
+# C library build artifacts (keep source)
+pcre2/build/
+pcre2/.git/
+
+# Test files
+test_*.json
+debug_*.json
